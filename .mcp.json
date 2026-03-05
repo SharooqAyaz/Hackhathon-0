@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "browser-mcp": {
+      "type": "stdio",
+      "command": "C:\\Users\\king\\Desktop\\hackathon-2\\AI_Employee_Vault\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\king\\Desktop\\hackathon-2\\AI_Employee_Vault\\mcp_browser_server.py"
+      ],
+      "env": {}
+    },
+    "odoo-mcp": {
+      "type": "stdio",
+      "command": "C:\\Users\\king\\Desktop\\hackathon-2\\AI_Employee_Vault\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\king\\Desktop\\hackathon-2\\AI_Employee_Vault\\odoo_mcp_server.py"
+      ],
+      "env": {}
+    },
+    "social-mcp": {
+      "type": "stdio",
+      "command": "C:\\Users\\king\\Desktop\\hackathon-2\\AI_Employee_Vault\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\king\\Desktop\\hackathon-2\\AI_Employee_Vault\\social_mcp_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

@@ -19,6 +19,12 @@
 # Nginx is reloaded after a successful renewal.
 0 3 * * * certbot renew --quiet && systemctl reload nginx
 
+# ── Daily CEO briefing + dashboard update at 08:00 UTC ───────────────────────
+# scheduled_daily.py generates Dashboard_Daily_<date>.md and (on Mondays)
+# the CEO Briefing in Briefings/. Uses PM2 cron_restart in ecosystem.config.js;
+# this entry is an alternative if you prefer raw cron over PM2.
+# 0 8 * * * cd /opt/ai-vault && .venv/bin/python scheduled_daily.py >> /var/log/odoo/scheduled_daily.log 2>&1
+
 # ── (Optional) Pre-sync security scan before git push ────────────────────────
 # Uncomment if you automate vault git push.
 # Prevents committing secrets discovered since the last manual scan.
