@@ -1,0 +1,40 @@
+[
+  {
+    "timestamp": "2026-02-19T02:27:37.923304+00:00",
+    "action_type": "ceo_briefing",
+    "status": "dry_run",
+    "reference_id": "audit",
+    "details": "Period: 2026-02-12 to 2026-02-19"
+  },
+  {
+    "timestamp": "2026-02-19T02:27:55.309110+00:00",
+    "action_type": "ceo_briefing",
+    "status": "dry_run",
+    "reference_id": "audit",
+    "details": "Period: 2026-02-12 to 2026-02-19"
+  },
+  {
+    "timestamp": "2026-02-19T14:35:06.876138+00:00",
+    "action_type": "audit_test",
+    "status": "success",
+    "actor": "orchestrator",
+    "reference_id": "step7-verify",
+    "details": "Step 7 audit log test"
+  },
+  {
+    "timestamp": "2026-02-19T14:44:57.778098+00:00",
+    "action_type": "ralph_loop_start",
+    "status": "pending",
+    "actor": "orchestrator",
+    "reference_id": "demo-task",
+    "details": "Loop started — Demo Task (max_iterations=5)"
+  },
+  {
+    "timestamp": "2026-02-19T14:44:57.782387+00:00",
+    "action_type": "ralph_loop_complete",
+    "status": "success",
+    "actor": "orchestrator",
+    "reference_id": "demo-task",
+    "details": "Demo Task — token after 3 iteration(s)"
+  }
+]

@@ -1,0 +1,30 @@
+# =============================================================================
+# crontab.example — Reference cron entries installed by cloud_setup.sh
+#
+# These entries are merged into the system crontab by cloud_setup.sh.
+# Shown here for documentation and manual recovery.
+#
+# To view active crontab:   crontab -l
+# To edit:                  crontab -e
+# To restore from this file: crontab crontab.example
+# =============================================================================
+
+# ── Daily PostgreSQL backup at 02:00 UTC ─────────────────────────────────────
+# Runs pg_dump for odoo_ai, gzips, rotates backups older than 30 days,
+# integrity-checks the archive.  Log → /var/log/odoo/backup.log
+0 2 * * * /usr/local/bin/backup_odoo.sh >> /var/log/odoo/backup.log 2>&1
+
+# ── Let's Encrypt certificate renewal at 03:00 UTC ───────────────────────────
+# Certbot renews certificates if they expire within 30 days.
+# Nginx is reloaded after a successful renewal.
+0 3 * * * certbot renew --quiet && systemctl reload nginx
+
+# ── (Optional) Pre-sync security scan before git push ────────────────────────
+# Uncomment if you automate vault git push.
+# Prevents committing secrets discovered since the last manual scan.
+# 55 1 * * * cd /opt/ai-vault && .venv/bin/python security_guard.py --pre-sync >> /var/log/odoo/security_scan.log 2>&1
+
+# ── (Optional) Vault git auto-push at 01:00 UTC ──────────────────────────────
+# Pushes daily changes from cloud vault to origin (GitHub / Gitea).
+# Requires SSH key auth configured for the git remote.
+# 0 1 * * * cd /opt/ai-vault && git add -A && git diff --cached --quiet || git commit -m "chore: daily vault sync $(date -u +%Y-%m-%dT%H:%M:%SZ)" && git push origin main >> /var/log/odoo/vault_sync.log 2>&1

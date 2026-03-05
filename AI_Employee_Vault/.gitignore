@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# State (credentials, tokens, browser sessions)
+state/credentials/
+state/browser_profile/
+state/gmail_processed.json
+
+# Node
+node_modules/
+package-lock.json
+=3.13.0
+
+# API credentials and secrets — NEVER commit any of these
+*.env
+.env
+.env.*
+!.env.*.example        # allow example templates
+.env.odoo
+.env.social
+.env.smtp
+.env.a2a
+banking_creds.json
+banking_creds*.json
+whatsapp_session/
+whatsapp_session*/
+wa_session/
+*.session
+*.session.json
+credentials.json
+client_secret*.json    # OAuth secrets (keep token.json out too)
+token.json
+
+# Volatile lock files (never commit)
+Logs/*.json.lock
+*.lock
+
+# In_Progress/ is ephemeral runtime state — do NOT sync between machines.
+# Each machine manages its own In_Progress/ independently.
+In_Progress/
+
+# OS
+Thumbs.db
+.DS_Store

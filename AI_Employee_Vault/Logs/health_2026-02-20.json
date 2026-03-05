@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": "2026-02-20T01:20:43.658005+00:00",
+    "overall": "critical",
+    "checks": [
+      {
+        "name": "pm2",
+        "status": "warning",
+        "message": "pm2 binary not found — process check skipped (local dev?)",
+        "action_taken": ""
+      },
+      {
+        "name": "disk",
+        "status": "ok",
+        "message": "Disk usage 53.4% (55.3 GB free)",
+        "action_taken": ""
+      },
+      {
+        "name": "odoo_api",
+        "status": "critical",
+        "message": "Odoo unreachable: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+        "action_taken": ""
+      },
+      {
+        "name": "gmail_api",
+        "status": "ok",
+        "message": "Reached oauth2.googleapis.com:443",
+        "action_taken": ""
+      }
+    ]
+  }
+]

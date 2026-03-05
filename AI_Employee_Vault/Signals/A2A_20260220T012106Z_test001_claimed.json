@@ -1,0 +1,10 @@
+{
+  "type": "claimed",
+  "task_id": "test001",
+  "source_agent": "cloud",
+  "target_agent": "local",
+  "priority": "normal",
+  "payload": {},
+  "timestamp": "2026-02-20T01:21:06.965610+00:00",
+  "delivery": "file"
+}

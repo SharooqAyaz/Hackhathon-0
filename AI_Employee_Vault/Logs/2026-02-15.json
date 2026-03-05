@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-02-15T19:22:43.603867+00:00",
+    "action_type": "test",
+    "status": "success",
+    "reference_id": "test-001",
+    "details": "Logger smoke test"
+  },
+  {
+    "timestamp": "2026-02-15T19:31:55.614421+00:00",
+    "action_type": "linkedin_post",
+    "status": "success",
+    "reference_id": "a41f55f0",
+    "details": "LinkedIn post task created: Test topic: AI in business"
+  },
+  {
+    "timestamp": "2026-02-15T19:32:33.867652+00:00",
+    "action_type": "daily_summary",
+    "status": "success",
+    "reference_id": "daily-2026-02-15",
+    "details": "Summary generated: Dashboard_Daily_2026-02-15.md"
+  }
+]

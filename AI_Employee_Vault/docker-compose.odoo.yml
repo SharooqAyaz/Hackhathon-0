@@ -1,0 +1,55 @@
+# ── Gold Tier: Odoo Community + PostgreSQL ───────────────────────────────────
+# Start:  docker compose -f docker-compose.odoo.yml --env-file .env.odoo up -d
+# Stop:   docker compose -f docker-compose.odoo.yml down
+# Logs:   docker compose -f docker-compose.odoo.yml logs -f odoo
+# UI:     http://localhost:8069  (create DB on first run)
+
+services:
+
+  odoo_db:
+    image: postgres:15-alpine
+    container_name: ai_employee_odoo_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${ODOO_DB_NAME:-odoo_ai}
+      POSTGRES_USER: ${ODOO_DB_USER:-odoo}
+      POSTGRES_PASSWORD: ${ODOO_DB_PASSWORD:-odoo_pass}
+    volumes:
+      - odoo_db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${ODOO_DB_USER:-odoo}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  odoo:
+    image: odoo:17.0
+    container_name: ai_employee_odoo
+    restart: unless-stopped
+    depends_on:
+      odoo_db:
+        condition: service_healthy
+    environment:
+      HOST: odoo_db
+      PORT: 5432
+      USER: ${ODOO_DB_USER:-odoo}
+      PASSWORD: ${ODOO_DB_PASSWORD:-odoo_pass}
+    volumes:
+      - odoo_data:/var/lib/odoo
+      - ./odoo_addons:/mnt/extra-addons   # optional custom addons folder
+    ports:
+      - "8069:8069"
+    command: >
+      odoo
+      --db_host=odoo_db
+      --db_port=5432
+      --db_user=${ODOO_DB_USER:-odoo}
+      --db_password=${ODOO_DB_PASSWORD:-odoo_pass}
+      --xmlrpc-interface=0.0.0.0
+      --xmlrpc-port=8069
+
+volumes:
+  odoo_db_data:
+  odoo_data:

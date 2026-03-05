@@ -1,0 +1,554 @@
+[
+  {
+    "timestamp": "2026-02-20T00:07:05.388375+00:00",
+    "action_type": "claim_by_move",
+    "status": "success",
+    "actor": "cloud",
+    "reference_id": "claim_test_00001",
+    "details": "Claimed by cloud: claim_test_00001.md"
+  },
+  {
+    "timestamp": "2026-02-20T00:07:05.402857+00:00",
+    "action_type": "claim_release",
+    "status": "pending",
+    "actor": "cloud",
+    "reference_id": "claim_test_00001",
+    "details": "cloud released claim: test_release"
+  },
+  {
+    "timestamp": "2026-02-20T00:31:25.839037+00:00",
+    "action_type": "security_quarantine",
+    "status": "high",
+    "actor": "security_guard",
+    "reference_id": "dirty_test",
+    "details": "Quarantined dirty_test.md: 2 finding(s) — password_assignment, odoo_password"
+  },
+  {
+    "timestamp": "2026-02-20T00:32:05.403190+00:00",
+    "action_type": "security_quarantine",
+    "status": "high",
+    "actor": "security_guard",
+    "reference_id": "dirty_test",
+    "details": "Quarantined dirty_test.md: 2 finding(s) — odoo_password, password_assignment"
+  },
+  {
+    "timestamp": "2026-02-20T00:54:43.437018+00:00",
+    "action_type": "demo_task_drop",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "a426fb9a",
+    "details": "Invoice request: Acme Corp web services"
+  },
+  {
+    "timestamp": "2026-02-20T00:54:43.784234+00:00",
+    "action_type": "demo_route",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "a426fb9a",
+    "details": "domain=business zone=local"
+  },
+  {
+    "timestamp": "2026-02-20T00:54:44.184491+00:00",
+    "action_type": "demo_create_invoice",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "a426fb9a",
+    "details": "Draft invoice #9999 for Acme Corp $1200.00"
+  },
+  {
+    "timestamp": "2026-02-20T00:54:44.499115+00:00",
+    "action_type": "demo_handoff_written",
+    "status": "hitl_pending",
+    "actor": "demo_platinum",
+    "reference_id": "a426fb9a",
+    "details": "Updates/LOCAL_HANDOFF_a426fb9a.md"
+  },
+  {
+    "timestamp": "2026-02-20T00:54:45.928764+00:00",
+    "action_type": "offline_recovery",
+    "status": "hitl_pending",
+    "actor": "offline_recovery",
+    "reference_id": "startup_scan",
+    "details": "Recovery scan complete: 3 pending item(s) — 1 handoff(s), 1 invoice approval(s), 1 cloud draft(s)"
+  },
+  {
+    "timestamp": "2026-02-20T00:54:46.681239+00:00",
+    "action_type": "demo_human_approve",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "a426fb9a",
+    "details": "Human approved: LOCAL_HANDOFF_a426fb9a.md"
+  },
+  {
+    "timestamp": "2026-02-20T00:54:47.499675+00:00",
+    "action_type": "demo_post_invoice",
+    "status": "dry_run",
+    "actor": "demo_platinum",
+    "reference_id": "a426fb9a",
+    "details": "[DRY-RUN] Would post invoice #9999"
+  },
+  {
+    "timestamp": "2026-02-20T00:54:47.507387+00:00",
+    "action_type": "demo_task_done",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "a426fb9a",
+    "details": "Task completed"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:27.465596+00:00",
+    "action_type": "demo_task_drop",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "ce7ab958",
+    "details": "Invoice request: Acme Corp web services"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:27.800530+00:00",
+    "action_type": "demo_route",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "ce7ab958",
+    "details": "domain=business zone=local"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:28.166551+00:00",
+    "action_type": "demo_create_invoice",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "ce7ab958",
+    "details": "Draft invoice #9999 for Acme Corp $1200.00"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:28.500018+00:00",
+    "action_type": "demo_handoff_written",
+    "status": "hitl_pending",
+    "actor": "demo_platinum",
+    "reference_id": "ce7ab958",
+    "details": "Updates/LOCAL_HANDOFF_ce7ab958.md"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:29.930060+00:00",
+    "action_type": "offline_recovery",
+    "status": "hitl_pending",
+    "actor": "offline_recovery",
+    "reference_id": "startup_scan",
+    "details": "Recovery scan complete: 3 pending item(s) — 1 handoff(s), 1 invoice approval(s), 1 cloud draft(s)"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:30.744417+00:00",
+    "action_type": "demo_human_approve",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "ce7ab958",
+    "details": "Human approved: LOCAL_HANDOFF_ce7ab958.md"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:31.363529+00:00",
+    "action_type": "demo_post_invoice",
+    "status": "dry_run",
+    "actor": "demo_platinum",
+    "reference_id": "ce7ab958",
+    "details": "[DRY-RUN] Would post invoice #9999"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:31.368771+00:00",
+    "action_type": "demo_task_done",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "ce7ab958",
+    "details": "Task completed"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:44.857437+00:00",
+    "action_type": "demo_task_drop",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "41dc8553",
+    "details": "LinkedIn post: AI Employee launch announcement"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:45.236862+00:00",
+    "action_type": "demo_route",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "41dc8553",
+    "details": "domain=business zone=local"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:45.941508+00:00",
+    "action_type": "demo_handoff_written",
+    "status": "hitl_pending",
+    "actor": "demo_platinum",
+    "reference_id": "41dc8553",
+    "details": "Updates/LOCAL_HANDOFF_41dc8553.md"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:47.424418+00:00",
+    "action_type": "offline_recovery",
+    "status": "hitl_pending",
+    "actor": "offline_recovery",
+    "reference_id": "startup_scan",
+    "details": "Recovery scan complete: 3 pending item(s) — 2 handoff(s), 0 invoice approval(s), 1 cloud draft(s)"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:48.154358+00:00",
+    "action_type": "demo_human_approve",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "41dc8553",
+    "details": "Human approved: LOCAL_HANDOFF_41dc8553.md"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:48.761808+00:00",
+    "action_type": "demo_publish_social",
+    "status": "dry_run",
+    "actor": "demo_platinum",
+    "reference_id": "41dc8553",
+    "details": "[DRY-RUN] Would publish LinkedIn post"
+  },
+  {
+    "timestamp": "2026-02-20T00:55:48.779946+00:00",
+    "action_type": "demo_task_done",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "41dc8553",
+    "details": "Task completed"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:10.535735+00:00",
+    "action_type": "demo_task_drop",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "c53f430d",
+    "details": "Invoice request: Acme Corp web services"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:10.912108+00:00",
+    "action_type": "demo_route",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "c53f430d",
+    "details": "domain=business zone=local"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:11.326848+00:00",
+    "action_type": "demo_create_invoice",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "c53f430d",
+    "details": "Draft invoice #9999 for Acme Corp $1200.00"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:11.650391+00:00",
+    "action_type": "demo_handoff_written",
+    "status": "hitl_pending",
+    "actor": "demo_platinum",
+    "reference_id": "c53f430d",
+    "details": "Updates/LOCAL_HANDOFF_c53f430d.md"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:13.067036+00:00",
+    "action_type": "offline_recovery",
+    "status": "hitl_pending",
+    "actor": "offline_recovery",
+    "reference_id": "startup_scan",
+    "details": "Recovery scan complete: 3 pending item(s) — 1 handoff(s), 1 invoice approval(s), 1 cloud draft(s)"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:13.832174+00:00",
+    "action_type": "demo_human_approve",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "c53f430d",
+    "details": "Human approved: LOCAL_HANDOFF_c53f430d.md"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:14.464949+00:00",
+    "action_type": "demo_post_invoice",
+    "status": "dry_run",
+    "actor": "demo_platinum",
+    "reference_id": "c53f430d",
+    "details": "[DRY-RUN] Would post invoice #9999"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:14.478644+00:00",
+    "action_type": "demo_task_done",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "c53f430d",
+    "details": "Task completed"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:23.461554+00:00",
+    "action_type": "demo_task_drop",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "dbbc1104",
+    "details": "LinkedIn post: AI Employee launch announcement"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:23.821539+00:00",
+    "action_type": "demo_route",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "dbbc1104",
+    "details": "domain=business zone=local"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:24.518126+00:00",
+    "action_type": "demo_handoff_written",
+    "status": "hitl_pending",
+    "actor": "demo_platinum",
+    "reference_id": "dbbc1104",
+    "details": "Updates/LOCAL_HANDOFF_dbbc1104.md"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:25.979331+00:00",
+    "action_type": "offline_recovery",
+    "status": "hitl_pending",
+    "actor": "offline_recovery",
+    "reference_id": "startup_scan",
+    "details": "Recovery scan complete: 3 pending item(s) — 2 handoff(s), 0 invoice approval(s), 1 cloud draft(s)"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:26.696612+00:00",
+    "action_type": "demo_human_approve",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "dbbc1104",
+    "details": "Human approved: LOCAL_HANDOFF_dbbc1104.md"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:27.310503+00:00",
+    "action_type": "demo_publish_social",
+    "status": "dry_run",
+    "actor": "demo_platinum",
+    "reference_id": "dbbc1104",
+    "details": "[DRY-RUN] Would publish LinkedIn post"
+  },
+  {
+    "timestamp": "2026-02-20T01:20:27.332450+00:00",
+    "action_type": "demo_task_done",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "dbbc1104",
+    "details": "Task completed"
+  },
+  {
+    "timestamp": "2026-02-20T01:21:06.967047+00:00",
+    "action_type": "a2a_send_claimed",
+    "status": "success",
+    "actor": "a2a_client",
+    "reference_id": "test001",
+    "details": "[A2A] claimed delivered via file"
+  },
+  {
+    "timestamp": "2026-02-20T01:21:13.774890+00:00",
+    "action_type": "offline_recovery",
+    "status": "hitl_pending",
+    "actor": "offline_recovery",
+    "reference_id": "startup_scan",
+    "details": "Recovery scan complete: 3 pending item(s) — 2 handoff(s), 0 invoice approval(s), 1 cloud draft(s)"
+  },
+  {
+    "timestamp": "2026-02-20T01:22:23.181942+00:00",
+    "action_type": "offline_recovery",
+    "status": "hitl_pending",
+    "actor": "offline_recovery",
+    "reference_id": "startup_scan",
+    "details": "Recovery scan complete: 2 pending item(s) — 1 handoff(s), 0 invoice approval(s), 1 cloud draft(s)"
+  },
+  {
+    "timestamp": "2026-02-20T01:22:36.039767+00:00",
+    "action_type": "demo_task_drop",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "1db379e5",
+    "details": "Invoice request: Acme Corp web services"
+  },
+  {
+    "timestamp": "2026-02-20T01:22:36.411100+00:00",
+    "action_type": "demo_route",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "1db379e5",
+    "details": "domain=business zone=local"
+  },
+  {
+    "timestamp": "2026-02-20T01:22:36.775853+00:00",
+    "action_type": "demo_create_invoice",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "1db379e5",
+    "details": "Draft invoice #9999 for Acme Corp $1200.00"
+  },
+  {
+    "timestamp": "2026-02-20T01:22:37.107807+00:00",
+    "action_type": "demo_handoff_written",
+    "status": "hitl_pending",
+    "actor": "demo_platinum",
+    "reference_id": "1db379e5",
+    "details": "Updates/LOCAL_HANDOFF_1db379e5.md"
+  },
+  {
+    "timestamp": "2026-02-20T01:22:38.522962+00:00",
+    "action_type": "offline_recovery",
+    "status": "hitl_pending",
+    "actor": "offline_recovery",
+    "reference_id": "startup_scan",
+    "details": "Recovery scan complete: 3 pending item(s) — 1 handoff(s), 1 invoice approval(s), 1 cloud draft(s)"
+  },
+  {
+    "timestamp": "2026-02-20T01:22:39.254740+00:00",
+    "action_type": "demo_human_approve",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "1db379e5",
+    "details": "Human approved: LOCAL_HANDOFF_1db379e5.md"
+  },
+  {
+    "timestamp": "2026-02-20T01:22:39.868570+00:00",
+    "action_type": "demo_post_invoice",
+    "status": "dry_run",
+    "actor": "demo_platinum",
+    "reference_id": "1db379e5",
+    "details": "[DRY-RUN] Would post invoice #9999"
+  },
+  {
+    "timestamp": "2026-02-20T01:22:39.891941+00:00",
+    "action_type": "demo_task_done",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "1db379e5",
+    "details": "Task completed"
+  },
+  {
+    "timestamp": "2026-02-20T14:24:53.032841+00:00",
+    "action_type": "demo_task_drop",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "e9ca740b",
+    "details": "Invoice request: Acme Corp web services"
+  },
+  {
+    "timestamp": "2026-02-20T14:24:53.384473+00:00",
+    "action_type": "demo_route",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "e9ca740b",
+    "details": "domain=business zone=local"
+  },
+  {
+    "timestamp": "2026-02-20T14:24:53.800145+00:00",
+    "action_type": "demo_create_invoice",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "e9ca740b",
+    "details": "Draft invoice #9999 for Acme Corp $1200.00"
+  },
+  {
+    "timestamp": "2026-02-20T14:24:54.171096+00:00",
+    "action_type": "demo_handoff_written",
+    "status": "hitl_pending",
+    "actor": "demo_platinum",
+    "reference_id": "e9ca740b",
+    "details": "Updates/LOCAL_HANDOFF_e9ca740b.md"
+  },
+  {
+    "timestamp": "2026-02-20T14:24:55.775348+00:00",
+    "action_type": "offline_recovery",
+    "status": "hitl_pending",
+    "actor": "offline_recovery",
+    "reference_id": "startup_scan",
+    "details": "Recovery scan complete: 3 pending item(s) — 1 handoff(s), 1 invoice approval(s), 1 cloud draft(s)"
+  },
+  {
+    "timestamp": "2026-02-20T14:24:56.565159+00:00",
+    "action_type": "demo_human_approve",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "e9ca740b",
+    "details": "Human approved: LOCAL_HANDOFF_e9ca740b.md"
+  },
+  {
+    "timestamp": "2026-02-20T14:24:57.204012+00:00",
+    "action_type": "demo_post_invoice",
+    "status": "dry_run",
+    "actor": "demo_platinum",
+    "reference_id": "e9ca740b",
+    "details": "[DRY-RUN] Would post invoice #9999"
+  },
+  {
+    "timestamp": "2026-02-20T14:24:57.284242+00:00",
+    "action_type": "demo_task_done",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "e9ca740b",
+    "details": "Task completed"
+  },
+  {
+    "timestamp": "2026-02-20T14:25:03.509198+00:00",
+    "action_type": "demo_task_drop",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "218055f1",
+    "details": "Invoice request: Acme Corp web services"
+  },
+  {
+    "timestamp": "2026-02-20T14:25:03.880623+00:00",
+    "action_type": "demo_route",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "218055f1",
+    "details": "domain=business zone=local"
+  },
+  {
+    "timestamp": "2026-02-20T14:25:04.299811+00:00",
+    "action_type": "demo_create_invoice",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "218055f1",
+    "details": "Draft invoice #9999 for Acme Corp $1200.00"
+  },
+  {
+    "timestamp": "2026-02-20T14:25:04.684179+00:00",
+    "action_type": "demo_handoff_written",
+    "status": "hitl_pending",
+    "actor": "demo_platinum",
+    "reference_id": "218055f1",
+    "details": "Updates/LOCAL_HANDOFF_218055f1.md"
+  },
+  {
+    "timestamp": "2026-02-20T14:25:06.256501+00:00",
+    "action_type": "offline_recovery",
+    "status": "hitl_pending",
+    "actor": "offline_recovery",
+    "reference_id": "startup_scan",
+    "details": "Recovery scan complete: 3 pending item(s) — 1 handoff(s), 1 invoice approval(s), 1 cloud draft(s)"
+  },
+  {
+    "timestamp": "2026-02-20T14:25:07.031266+00:00",
+    "action_type": "demo_human_approve",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "218055f1",
+    "details": "Human approved: LOCAL_HANDOFF_218055f1.md"
+  },
+  {
+    "timestamp": "2026-02-20T14:25:07.726489+00:00",
+    "action_type": "demo_post_invoice",
+    "status": "dry_run",
+    "actor": "demo_platinum",
+    "reference_id": "218055f1",
+    "details": "[DRY-RUN] Would post invoice #9999"
+  },
+  {
+    "timestamp": "2026-02-20T14:25:07.831597+00:00",
+    "action_type": "demo_task_done",
+    "status": "success",
+    "actor": "demo_platinum",
+    "reference_id": "218055f1",
+    "details": "Task completed"
+  }
+]
